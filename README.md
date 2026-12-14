@@ -22,6 +22,10 @@
   <a href="https://www.linkedin.com/in/md-tanjim/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
+   <a href="https://md-tanjim.vercel.app">
+    <img src="https://shields.io" alt="Portfolio" />
+  </a>
+
 </p>
 
 ---
